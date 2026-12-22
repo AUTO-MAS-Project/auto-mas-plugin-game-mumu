@@ -16,5 +16,6 @@
   "plugins.mumu_adapter.game.config.info.force_kill_before_launch.label": "Stop all instances before startup",
   "plugins.mumu_adapter.game.config.info.force_kill_before_launch.tip": "Before starting an offline instance, requests a normal shutdown of other instances, then forcibly stops MuMu processes across this PC. This interrupts other tasks. Leave this off when running multiple instances.",
   "plugins.mumu_adapter.game.config.info.force_kill_on_close.label": "Force-stop all instances on close",
-  "plugins.mumu_adapter.game.config.info.force_kill_on_close.tip": "Closing any instance forcibly stops MuMu processes across this PC, even if that instance exited normally. This can interrupt other tasks and cause loss of unsaved data."
+  "plugins.mumu_adapter.game.config.info.force_kill_on_close.tip": "Closing any instance forcibly stops MuMu processes across this PC, even if that instance exited normally. This can interrupt other tasks and cause loss of unsaved data.",
+  "plugins.mumu_adapter.game.config.creation.name.tip": "Name of the new instance"
 }

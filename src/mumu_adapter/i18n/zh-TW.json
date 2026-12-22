@@ -16,5 +16,6 @@
   "plugins.mumu_adapter.game.config.info.force_kill_before_launch.label": "啟動前關閉所有執行個體",
   "plugins.mumu_adapter.game.config.info.force_kill_before_launch.tip": "啟動離線執行個體前，先要求其他執行個體正常關機，再強制結束本機的 MuMu 相關處理程序。其他託管任務會中斷，多開時請關閉此選項。",
   "plugins.mumu_adapter.game.config.info.force_kill_on_close.label": "關閉時強制結束所有執行個體",
-  "plugins.mumu_adapter.game.config.info.force_kill_on_close.tip": "關閉任一執行個體時，即使它已正常結束，也會強制結束本機的 MuMu 相關處理程序。其他任務可能中斷，未儲存的資料可能遺失。"
+  "plugins.mumu_adapter.game.config.info.force_kill_on_close.tip": "關閉任一執行個體時，即使它已正常結束，也會強制結束本機的 MuMu 相關處理程序。其他任務可能中斷，未儲存的資料可能遺失。",
+  "plugins.mumu_adapter.game.config.creation.name.tip": "新執行個體的名稱"
 }

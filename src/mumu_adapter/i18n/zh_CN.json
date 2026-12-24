@@ -16,5 +16,6 @@
   "plugins.mumu_adapter.game.config.info.force_kill_before_launch.label": "启动前关闭所有实例",
   "plugins.mumu_adapter.game.config.info.force_kill_before_launch.tip": "启动离线实例前，先请求其他实例正常关机，再强制结束本机的 MuMu 相关进程。其他实例的托管任务会中断，多开时请关闭此项。",
   "plugins.mumu_adapter.game.config.info.force_kill_on_close.label": "关闭时强制结束所有实例",
-  "plugins.mumu_adapter.game.config.info.force_kill_on_close.tip": "关闭任一实例时，即使它已正常退出，也会强制结束本机的 MuMu 相关进程。其他实例的任务可能中断，未保存的数据可能丢失。"
+  "plugins.mumu_adapter.game.config.info.force_kill_on_close.tip": "关闭任一实例时，即使它已正常退出，也会强制结束本机的 MuMu 相关进程。其他实例的任务可能中断，未保存的数据可能丢失。",
+  "plugins.mumu_adapter.game.config.creation.name.tip": "新实例的名称"
 }

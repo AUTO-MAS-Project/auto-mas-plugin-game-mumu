@@ -16,5 +16,6 @@
   "plugins.mumu_adapter.game.config.info.force_kill_before_launch.label": "Vor dem Start alle Instanzen beenden",
   "plugins.mumu_adapter.game.config.info.force_kill_before_launch.tip": "Vor dem Start einer inaktiven Instanz werden die übrigen zum Herunterfahren aufgefordert. Anschließend werden MuMu-Prozesse auf dem gesamten PC zwangsweise beendet. Dies unterbricht andere Aufgaben. Lassen Sie diese Option bei Parallelbetrieb ausgeschaltet.",
   "plugins.mumu_adapter.game.config.info.force_kill_on_close.label": "Beim Schließen alle Instanzen stoppen",
-  "plugins.mumu_adapter.game.config.info.force_kill_on_close.tip": "Beim Schließen einer Instanz werden MuMu-Prozesse auf dem gesamten PC zwangsweise beendet, auch nach einem regulären Herunterfahren. Dadurch können andere Aufgaben unterbrochen werden und ungespeicherte Daten verloren gehen."
+  "plugins.mumu_adapter.game.config.info.force_kill_on_close.tip": "Beim Schließen einer Instanz werden MuMu-Prozesse auf dem gesamten PC zwangsweise beendet, auch nach einem regulären Herunterfahren. Dadurch können andere Aufgaben unterbrochen werden und ungespeicherte Daten verloren gehen.",
+  "plugins.mumu_adapter.game.config.creation.name.tip": "Name der neuen Instanz"
 }

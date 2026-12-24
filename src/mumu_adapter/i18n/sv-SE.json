@@ -16,5 +16,6 @@
   "plugins.mumu_adapter.game.config.info.force_kill_before_launch.label": "Stäng alla instanser före start",
   "plugins.mumu_adapter.game.config.info.force_kill_before_launch.tip": "Innan en avstängd instans startar ombeds övriga instanser att stängas av normalt. Sedan tvångsavslutas MuMu-processer på hela datorn. Det avbryter andra uppgifter. Låt alternativet vara avstängt när du kör flera instanser.",
   "plugins.mumu_adapter.game.config.info.force_kill_on_close.label": "Tvångsavsluta alla vid stängning",
-  "plugins.mumu_adapter.game.config.info.force_kill_on_close.tip": "När du stänger en instans tvångsavslutas MuMu-processer på hela datorn, även om instansen stängdes av normalt. Andra uppgifter kan avbrytas och osparade data kan gå förlorade."
+  "plugins.mumu_adapter.game.config.info.force_kill_on_close.tip": "När du stänger en instans tvångsavslutas MuMu-processer på hela datorn, även om instansen stängdes av normalt. Andra uppgifter kan avbrytas och osparade data kan gå förlorade.",
+  "plugins.mumu_adapter.game.config.creation.name.tip": "Namn på den nya instansen"
 }
